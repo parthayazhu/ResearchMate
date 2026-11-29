@@ -1,0 +1,3 @@
+track = "T3"
+name = "ResearchMate"
+pitch = "An autonomous agent that monitors arXiv, analyses new papers, keeps a reference library with notes and deadlines, and writes a weekly reading brief - with code-enforced guardrails, a kill switch and a full audit trail."
