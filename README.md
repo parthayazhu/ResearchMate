@@ -81,3 +81,20 @@ Use the CSV / JSONL download buttons to keep results.
 - `app.py` Streamlit UI - `cli.py` headless runner. See `AGENT.md` and `SAFETY.md`.
 
 License: MIT.
+
+
+
+## Safety and Trust Features
+
+ResearchMate includes built-in safety mechanisms to ensure controlled and reliable research workflows.
+
+- **Prompt Injection Protection:** Research papers are treated as untrusted input. Suspicious instructions are detected and flagged.
+- **Tool Allow-list:** Only approved tools can be used during agent execution.
+- **File Protection:** File writes are restricted to approved directories, and existing user files are protected from unintended overwriting.
+- **Secret Protection:** API keys are loaded through environment variables, and sensitive values are redacted from audit logs.
+- **Execution Limits:** Paper limits, API timeouts, retry limits and a single-run lock help prevent uncontrolled execution.
+- **Hallucination Guard:** Unsupported numerical claims are rejected during analysis.
+- **Kill Switch:** Users can stop an active agent run using the Stop Agent button.
+- **Audit Trail:** Agent activities and tool calls are recorded in a JSONL execution trace.
+
+For detailed safety implementation and tests, see [SAFETY.md](SAFETY.md).
